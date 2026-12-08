@@ -1,0 +1,6 @@
+{
+  "name": "RapidFire",
+  "description": "A podcast-style rapid-fire opinion game with AI-generated questions, voice input, and shareable social quote cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
